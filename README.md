@@ -6,6 +6,8 @@
 链接: https://pan.baidu.com/s/1zdAslGeqxsbXHPnY0yb4Yg 提取码: c37s。
 主数据以 PyTorch `.pt` 张量提供，节点分布变化扩展集沿用 `.npz` 格式并打包为 ZIP。
 
+**证明材料**在 `supporting_information.pdf` 
+
 ## 数据集包含什么
 
 **连续工况主数据集**：每个系统包含 10 个负荷水平与 10 个新能源渗透率组合，共 100 个工况；三个系统合计 **702,400 个故障样本**。一个样本对应一个工况下的一次故障仿真。
